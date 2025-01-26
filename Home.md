@@ -1,10 +1,6 @@
 # Welcome to the AdExtra wiki!
 
 Here we have some images of the current features: 
-https://cdn.discordapp.com/attachments/1326682733640028203/1330244395420880966/image.png?ex=6797d222&is=679680a2&hm=0db54dfcfced7f4a6d271128bae01b0d406917bc3e95a957ddc6c72c51190102&
 
-https://cdn.discordapp.com/attachments/1326682733640028203/1330233586816782386/image.png?ex=6797c811&is=67967691&hm=0768a7d515a13920342b7130d8dd87d5fc034db7c8544fbd493bd66f4d6e62d2&
-
-https://cdn.discordapp.com/attachments/1326682733640028203/1329900521515122801/image.png?ex=67973aa0&is=6795e920&hm=d9404a3a5067242e0664d941fbc986cdc71741815d5b1422fbc99d471cbfce55&
-
-https://cdn.discordapp.com/attachments/1326682733640028203/1326687404370952252/image.png?ex=679767ad&is=6796162d&hm=5fc940737769917ca65670d8a3fcebfdcd1f3f995f296ba95260c2c243614994&
+![creaturelist2](https://github.com/user-attachments/assets/a23f8c40-9aea-4809-9e4b-75a08d842657)
+![creaturelist1](https://github.com/user-attachments/assets/2f5c9258-8aa3-4e74-a11b-eff7e9307e87)
